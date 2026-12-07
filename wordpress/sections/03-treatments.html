@@ -1,0 +1,78 @@
+<!-- Archway Dental: treatments section.
+     Paste into a Salient/WPBakery Raw HTML element inside a full-width row
+     (row padding 0, 'Full Width Content'). Styles and JS load from the child theme. -->
+<section class="aw-section aw-treat" id="treatments">
+  <div class="aw-wrap">
+    <div class="aw-head">
+      <h2 class="aw-h2">What we can help with</h2>
+      <p class="aw-lede">Pick a treatment to see what it involves, how long it takes and what to expect afterwards.</p>
+    </div>
+    <div class="aw-treat__grid" data-aw-tabs>
+      <div class="aw-treat__list" role="tablist" aria-label="Treatments">
+        <button role="tab" id="aw-tab-checkup" aria-controls="aw-panel-checkup" aria-selected="true"><span>Check-ups &amp; cleaning</span><em>45 min</em></button>
+        <button role="tab" id="aw-tab-whitening" aria-controls="aw-panel-whitening" aria-selected="false" tabindex="-1"><span>Teeth whitening</span><em>1 visit</em></button>
+        <button role="tab" id="aw-tab-braces" aria-controls="aw-panel-braces" aria-selected="false" tabindex="-1"><span>Braces &amp; clear aligners</span><em>6 to 18 months</em></button>
+        <button role="tab" id="aw-tab-implants" aria-controls="aw-panel-implants" aria-selected="false" tabindex="-1"><span>Dental implants</span><em>2 to 3 visits</em></button>
+        <button role="tab" id="aw-tab-fillings" aria-controls="aw-panel-fillings" aria-selected="false" tabindex="-1"><span>Fillings &amp; crowns</span><em>1 to 2 visits</em></button>
+        <button role="tab" id="aw-tab-wisdom" aria-controls="aw-panel-wisdom" aria-selected="false" tabindex="-1"><span>Wisdom teeth</span><em>1 visit</em></button>
+      </div>
+
+      <div class="aw-treat__panels">
+        <article role="tabpanel" id="aw-panel-checkup" aria-labelledby="aw-tab-checkup" class="aw-treat__panel">
+          <figure class="aw-treat__img"><img src="/wp-content/themes/archway-salient-child/assets/images/service-checkup.jpg" alt="Hygienist gently cleaning a patient's teeth" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Check-ups &amp; cleaning</h3>
+            <p>A full exam, digital X-rays when needed, and a scale and polish. We show you the photos and explain anything we spot before suggesting next steps.</p>
+            <ul class="aw-ticks"><li>Low-dose digital X-rays</li><li>Gum health screening</li><li>Recommended every 6 months</li></ul>
+            <p class="aw-treat__price">From $65 per visit</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-whitening" aria-labelledby="aw-tab-whitening" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="/wp-content/themes/archway-salient-child/assets/images/service-whitening.jpg" alt="Patient smiling after a professional whitening session" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Teeth whitening</h3>
+            <p>In-chair whitening that lifts most smiles several shades in about an hour, plus custom trays to keep the results going at home.</p>
+            <ul class="aw-ticks"><li>Enamel-safe gel</li><li>Sensitivity care included</li><li>Take-home top-up kit</li></ul>
+            <p class="aw-treat__price">From $290</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-braces" aria-labelledby="aw-tab-braces" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="/wp-content/themes/archway-salient-child/assets/images/service-braces.jpg" alt="Clear aligner tray held next to a smiling young adult" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Braces &amp; clear aligners</h3>
+            <p>Straighter teeth with metal, ceramic or clear aligners. A 3D scan lets you preview your finished smile before you commit.</p>
+            <ul class="aw-ticks"><li>Free 3D smile preview</li><li>Options for teens and adults</li><li>Monthly payment plans</li></ul>
+            <p class="aw-treat__price">From $2,400</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-implants" aria-labelledby="aw-tab-implants" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="/wp-content/themes/archway-salient-child/assets/images/service-implants.jpg" alt="Dentist showing a patient a dental implant model" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Dental implants</h3>
+            <p>A permanent replacement for a missing tooth that looks, feels and chews like your own. Planned with 3D imaging for precise placement.</p>
+            <ul class="aw-ticks"><li>3D guided placement</li><li>Natural-looking crown</li><li>10-year implant warranty</li></ul>
+            <p class="aw-treat__price">From $1,850 per tooth</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-fillings" aria-labelledby="aw-tab-fillings" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="/wp-content/themes/archway-salient-child/assets/images/service-fillings.jpg" alt="Close-up of a dentist preparing a tooth-coloured filling" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Fillings &amp; crowns</h3>
+            <p>Tooth-coloured fillings and same-day ceramic crowns that repair damage while matching the shade of your natural teeth.</p>
+            <ul class="aw-ticks"><li>Mercury-free materials</li><li>Same-day crowns available</li><li>Shade-matched to your smile</li></ul>
+            <p class="aw-treat__price">From $120</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-wisdom" aria-labelledby="aw-tab-wisdom" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="/wp-content/themes/archway-salient-child/assets/images/service-wisdom.jpg" alt="Oral surgeon reviewing a panoramic X-ray with a patient" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Wisdom teeth</h3>
+            <p>Removal of painful or impacted wisdom teeth by our oral surgeon, with sedation options and a clear recovery plan.</p>
+            <ul class="aw-ticks"><li>Sedation available</li><li>Recovery kit to take home</li><li>Next-day follow-up message</li></ul>
+            <p class="aw-treat__price">From $240 per tooth</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>

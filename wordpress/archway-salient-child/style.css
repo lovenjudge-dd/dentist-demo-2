@@ -1,0 +1,19 @@
+/*
+Theme Name:   Archway Dental (Salient Child)
+Theme URI:    https://github.com/lovenjudge-dd/dentist-demo-2
+Description:  Child theme for the Archway Dental Studio demo. Loads the shared section styles and scripts used by the Raw HTML sections.
+Author:       LOVEN
+Author URI:   https://lovendesign.me
+Template:     salient
+Version:      1.0.0
+Text Domain:  archway-child
+*/
+
+/* Section styles live in assets/css/style.css (enqueued in functions.php).
+   Small Salient overrides go here. */
+
+/* Let our full-width sections touch the edges inside Salient rows */
+.wpb_raw_code .aw-hero,
+.wpb_raw_code .aw-section,
+.wpb_raw_code .aw-footer { margin-left: 0; margin-right: 0; }
+.wpb_raw_code.wpb_content_element { margin-bottom: 0 !important; }

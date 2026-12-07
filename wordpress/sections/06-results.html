@@ -1,0 +1,24 @@
+<!-- Archway Dental: results section.
+     Paste into a Salient/WPBakery Raw HTML element inside a full-width row
+     (row padding 0, 'Full Width Content'). Styles and JS load from the child theme. -->
+<section class="aw-section aw-results">
+  <div class="aw-wrap aw-results__grid">
+    <div class="aw-results__copy">
+      <h2 class="aw-h2">See the difference one visit makes.</h2>
+      <p class="aw-lede">Drag the handle to compare a patient's smile before and after a single in-chair whitening session.</p>
+      <dl class="aw-results__stats">
+        <div><dt>6 shades</dt><dd>average lift after one session</dd></div>
+        <div><dt>60 min</dt><dd>in the chair, start to finish</dd></div>
+      </dl>
+      <a class="aw-btn aw-btn--dark" href="#book">Book a whitening consult</a>
+    </div>
+    <div class="aw-compare" data-aw-compare style="--aw-pos:50%">
+      <img class="aw-compare__img" src="/wp-content/themes/archway-salient-child/assets/images/after.jpg" alt="Smile after whitening, noticeably brighter" loading="lazy">
+      <div class="aw-compare__before"><img class="aw-compare__img" src="/wp-content/themes/archway-salient-child/assets/images/before.jpg" alt="Same smile before whitening, with yellow staining" loading="lazy"></div>
+      <span class="aw-compare__tag aw-compare__tag--l">Before</span>
+      <span class="aw-compare__tag aw-compare__tag--r">After</span>
+      <span class="aw-compare__line" aria-hidden="true"><span></span></span>
+      <input class="aw-compare__range" type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+    </div>
+  </div>
+</section>

@@ -1,0 +1,53 @@
+<!-- Archway Dental: book section.
+     Paste into a Salient/WPBakery Raw HTML element inside a full-width row
+     (row padding 0, 'Full Width Content'). Styles and JS load from the child theme. -->
+<section class="aw-section aw-book" id="book">
+  <div class="aw-wrap aw-book__grid">
+    <div class="aw-book__info">
+      <h2 class="aw-h2">Book your visit</h2>
+      <p class="aw-lede">Send us your preferred time and we will confirm by text within one working hour.</p>
+      <table class="aw-hours">
+        <caption class="aw-sr">Opening hours</caption>
+        <tr><th scope="row">Monday to Friday</th><td>8:00 am to 7:00 pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>9:00 am to 5:00 pm</td></tr>
+        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </table>
+      <p class="aw-book__contact"><a href="tel:+15550142290">+1 555 014 2290</a><br><a href="mailto:hello@archwaydental.com">hello@archwaydental.com</a><br>24 Linden Avenue, Suite 3, Brookfield</p>
+    </div>
+    <form class="aw-form" data-aw-form novalidate>
+      <div class="aw-form__row">
+        <label>Full name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <div class="aw-form__row">
+        <label>Treatment
+          <select name="treatment" required>
+            <option value="">Choose one</option>
+            <option>Check-up &amp; cleaning</option>
+            <option>Teeth whitening</option>
+            <option>Braces &amp; clear aligners</option>
+            <option>Dental implants</option>
+            <option>Fillings &amp; crowns</option>
+            <option>Wisdom teeth</option>
+            <option>Emergency / tooth pain</option>
+          </select>
+        </label>
+        <label>Preferred date<input name="date" type="date" required></label>
+      </div>
+      <fieldset class="aw-form__times">
+        <legend>Best time of day</legend>
+        <label><input type="radio" name="time" value="Morning" checked><span>Morning</span></label>
+        <label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+        <label><input type="radio" name="time" value="Evening"><span>Evening</span></label>
+      </fieldset>
+      <label><span>Anything we should know? <span class="aw-form__opt">(optional)</span></span><textarea name="notes" rows="3"></textarea></label>
+      <p class="aw-form__error" role="alert" hidden>Please fill in your name, phone, email, treatment and date.</p>
+      <button class="aw-btn aw-btn--dark aw-btn--lg" type="submit">Request appointment</button>
+      <div class="aw-form__done" role="status" hidden>
+        <strong>Appointment requested</strong>
+        <p>Thanks. We will text you within one working hour to confirm your time.</p>
+      </div>
+    </form>
+  </div>
+</section>

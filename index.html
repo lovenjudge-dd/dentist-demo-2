@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archway Dental Studio | Gentle, modern dental care</title>
+  <meta name="description" content="Check-ups, whitening, braces and implants from a calm, modern dental studio. Book online in under a minute.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="aw-page">
+
+<!-- section:header -->
+<header class="aw-header" id="top">
+  <div class="aw-wrap aw-header__inner">
+    <a class="aw-logo" href="#top" aria-label="Archway Dental Studio, home">
+      <svg class="aw-logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34V20a12 12 0 0 1 24 0v14" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><circle cx="20" cy="21" r="3.2" fill="#F0A99E"/></svg>
+      <span>Archway<small>Dental Studio</small></span>
+    </a>
+    <nav class="aw-nav" aria-label="Main">
+      <button class="aw-nav__toggle" aria-expanded="false" aria-controls="aw-menu"><span class="aw-sr">Open menu</span><i></i><i></i></button>
+      <ul id="aw-menu" class="aw-nav__menu">
+        <li><a href="#treatments">Treatments</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pricing">Membership</a></li>
+        <li><a href="#team">Dentists</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li class="aw-nav__cta"><a class="aw-btn aw-btn--dark" href="#book">Book a visit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- /section -->
+
+<main>
+<!-- section:hero -->
+<section class="aw-hero">
+  <div class="aw-wrap aw-hero__grid">
+    <div class="aw-hero__copy">
+      <h1 class="aw-hero__title">Dental care that feels unhurried.</h1>
+      <p class="aw-hero__lede">Check-ups, whitening, braces and implants in a calm studio where every visit starts with a conversation, not a drill.</p>
+      <div class="aw-hero__actions">
+        <a class="aw-btn aw-btn--dark aw-btn--lg" href="#book">Book a visit</a>
+        <a class="aw-btn aw-btn--ghost aw-btn--lg" href="#treatments">See treatments</a>
+      </div>
+      <dl class="aw-hero__facts">
+        <div><dt>4.9 / 5</dt><dd>from 1,200+ patient reviews</dd></div>
+        <div><dt>12 years</dt><dd>caring for local families</dd></div>
+        <div><dt>100+</dt><dd>insurance plans accepted</dd></div>
+      </dl>
+    </div>
+    <div class="aw-hero__media">
+      <figure class="aw-arch aw-arch--hero">
+        <img src="assets/images/hero.jpg" alt="Smiling patient relaxing in a bright, modern dental chair" width="880" height="1100" fetchpriority="high">
+      </figure>
+      <div class="aw-status" data-aw-status aria-live="polite">
+        <span class="aw-status__dot"></span>
+        <span class="aw-status__text">Mon to Fri 8 am to 7 pm</span>
+      </div>
+      <div class="aw-hero__note">
+        <strong>Same-week appointments</strong>
+        <span>Emergency slots held every morning</span>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:treatments -->
+<section class="aw-section aw-treat" id="treatments">
+  <div class="aw-wrap">
+    <div class="aw-head">
+      <h2 class="aw-h2">What we can help with</h2>
+      <p class="aw-lede">Pick a treatment to see what it involves, how long it takes and what to expect afterwards.</p>
+    </div>
+    <div class="aw-treat__grid" data-aw-tabs>
+      <div class="aw-treat__list" role="tablist" aria-label="Treatments">
+        <button role="tab" id="aw-tab-checkup" aria-controls="aw-panel-checkup" aria-selected="true"><span>Check-ups &amp; cleaning</span><em>45 min</em></button>
+        <button role="tab" id="aw-tab-whitening" aria-controls="aw-panel-whitening" aria-selected="false" tabindex="-1"><span>Teeth whitening</span><em>1 visit</em></button>
+        <button role="tab" id="aw-tab-braces" aria-controls="aw-panel-braces" aria-selected="false" tabindex="-1"><span>Braces &amp; clear aligners</span><em>6 to 18 months</em></button>
+        <button role="tab" id="aw-tab-implants" aria-controls="aw-panel-implants" aria-selected="false" tabindex="-1"><span>Dental implants</span><em>2 to 3 visits</em></button>
+        <button role="tab" id="aw-tab-fillings" aria-controls="aw-panel-fillings" aria-selected="false" tabindex="-1"><span>Fillings &amp; crowns</span><em>1 to 2 visits</em></button>
+        <button role="tab" id="aw-tab-wisdom" aria-controls="aw-panel-wisdom" aria-selected="false" tabindex="-1"><span>Wisdom teeth</span><em>1 visit</em></button>
+      </div>
+
+      <div class="aw-treat__panels">
+        <article role="tabpanel" id="aw-panel-checkup" aria-labelledby="aw-tab-checkup" class="aw-treat__panel">
+          <figure class="aw-treat__img"><img src="assets/images/service-checkup.jpg" alt="Hygienist gently cleaning a patient's teeth" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Check-ups &amp; cleaning</h3>
+            <p>A full exam, digital X-rays when needed, and a scale and polish. We show you the photos and explain anything we spot before suggesting next steps.</p>
+            <ul class="aw-ticks"><li>Low-dose digital X-rays</li><li>Gum health screening</li><li>Recommended every 6 months</li></ul>
+            <p class="aw-treat__price">From $65 per visit</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-whitening" aria-labelledby="aw-tab-whitening" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="assets/images/service-whitening.jpg" alt="Patient smiling after a professional whitening session" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Teeth whitening</h3>
+            <p>In-chair whitening that lifts most smiles several shades in about an hour, plus custom trays to keep the results going at home.</p>
+            <ul class="aw-ticks"><li>Enamel-safe gel</li><li>Sensitivity care included</li><li>Take-home top-up kit</li></ul>
+            <p class="aw-treat__price">From $290</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-braces" aria-labelledby="aw-tab-braces" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="assets/images/service-braces.jpg" alt="Clear aligner tray held next to a smiling young adult" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Braces &amp; clear aligners</h3>
+            <p>Straighter teeth with metal, ceramic or clear aligners. A 3D scan lets you preview your finished smile before you commit.</p>
+            <ul class="aw-ticks"><li>Free 3D smile preview</li><li>Options for teens and adults</li><li>Monthly payment plans</li></ul>
+            <p class="aw-treat__price">From $2,400</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-implants" aria-labelledby="aw-tab-implants" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="assets/images/service-implants.jpg" alt="Dentist showing a patient a dental implant model" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Dental implants</h3>
+            <p>A permanent replacement for a missing tooth that looks, feels and chews like your own. Planned with 3D imaging for precise placement.</p>
+            <ul class="aw-ticks"><li>3D guided placement</li><li>Natural-looking crown</li><li>10-year implant warranty</li></ul>
+            <p class="aw-treat__price">From $1,850 per tooth</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-fillings" aria-labelledby="aw-tab-fillings" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="assets/images/service-fillings.jpg" alt="Close-up of a dentist preparing a tooth-coloured filling" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Fillings &amp; crowns</h3>
+            <p>Tooth-coloured fillings and same-day ceramic crowns that repair damage while matching the shade of your natural teeth.</p>
+            <ul class="aw-ticks"><li>Mercury-free materials</li><li>Same-day crowns available</li><li>Shade-matched to your smile</li></ul>
+            <p class="aw-treat__price">From $120</p>
+          </div>
+        </article>
+        <article role="tabpanel" id="aw-panel-wisdom" aria-labelledby="aw-tab-wisdom" class="aw-treat__panel" hidden>
+          <figure class="aw-treat__img"><img src="assets/images/service-wisdom.jpg" alt="Oral surgeon reviewing a panoramic X-ray with a patient" loading="lazy"></figure>
+          <div class="aw-treat__body">
+            <h3>Wisdom teeth</h3>
+            <p>Removal of painful or impacted wisdom teeth by our oral surgeon, with sedation options and a clear recovery plan.</p>
+            <ul class="aw-ticks"><li>Sedation available</li><li>Recovery kit to take home</li><li>Next-day follow-up message</li></ul>
+            <p class="aw-treat__price">From $240 per tooth</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:about -->
+<section class="aw-section aw-about" id="about">
+  <div class="aw-wrap aw-about__grid">
+    <div class="aw-about__media">
+      <figure class="aw-arch aw-about__a"><img src="assets/images/about-dentist.jpg" alt="Dentist talking a patient through their treatment plan" loading="lazy"></figure>
+      <figure class="aw-about__b"><img src="assets/images/about-studio.jpg" alt="Bright reception area with plants and natural light" loading="lazy"></figure>
+    </div>
+    <div class="aw-about__copy">
+      <h2 class="aw-h2">A studio built around how you feel in the chair.</h2>
+      <p class="aw-lede">We opened Archway in 2014 because too many people put off the dentist out of worry. So we slowed things down: longer appointments, plain-language explanations and prices agreed before treatment starts.</p>
+      <div class="aw-about__pair">
+        <div>
+          <h3>What we aim for</h3>
+          <p>A neighbourhood where nobody avoids the dentist because of fear or surprise bills.</p>
+        </div>
+        <div>
+          <h3>How we work</h3>
+          <p>Prevention first, the least invasive option that works, and your say at every step.</p>
+        </div>
+      </div>
+      <ul class="aw-why">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z"/></svg><div><strong>Clear, fixed quotes</strong><span>Written estimate before any treatment</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><div><strong>Unrushed visits</strong><span>Longer slots so nothing feels hurried</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c2.5-6 13.5-6 16 0M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg><div><strong>Nervous patients welcome</strong><span>Sedation and breaks whenever you need</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg><div><strong>Real people on the line</strong><span>Replies within one working hour</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:process -->
+<section class="aw-section aw-process">
+  <div class="aw-wrap">
+    <div class="aw-head aw-head--light">
+      <h2 class="aw-h2">Your first visit, step by step</h2>
+      <p class="aw-lede">No surprises. Here is exactly what happens from booking to your first treatment.</p>
+    </div>
+    <ol class="aw-steps">
+      <li>
+        <span class="aw-steps__n">1</span>
+        <h3>Book online or by phone</h3>
+        <p>Choose a time that suits you. We send a short health form so your visit starts on time.</p>
+      </li>
+      <li>
+        <span class="aw-steps__n">2</span>
+        <h3>Exam and a proper chat</h3>
+        <p>We check your teeth, show you the photos and talk through what we see and your options.</p>
+      </li>
+      <li>
+        <span class="aw-steps__n">3</span>
+        <h3>A plan with a fixed price</h3>
+        <p>You leave with a written plan and quote. Treatment only starts once you are happy with both.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:results -->
+<section class="aw-section aw-results">
+  <div class="aw-wrap aw-results__grid">
+    <div class="aw-results__copy">
+      <h2 class="aw-h2">See the difference one visit makes.</h2>
+      <p class="aw-lede">Drag the handle to compare a patient's smile before and after a single in-chair whitening session.</p>
+      <dl class="aw-results__stats">
+        <div><dt>6 shades</dt><dd>average lift after one session</dd></div>
+        <div><dt>60 min</dt><dd>in the chair, start to finish</dd></div>
+      </dl>
+      <a class="aw-btn aw-btn--dark" href="#book">Book a whitening consult</a>
+    </div>
+    <div class="aw-compare" data-aw-compare style="--aw-pos:50%">
+      <img class="aw-compare__img" src="assets/images/after.jpg" alt="Smile after whitening, noticeably brighter" loading="lazy">
+      <div class="aw-compare__before"><img class="aw-compare__img" src="assets/images/before.jpg" alt="Same smile before whitening, with yellow staining" loading="lazy"></div>
+      <span class="aw-compare__tag aw-compare__tag--l">Before</span>
+      <span class="aw-compare__tag aw-compare__tag--r">After</span>
+      <span class="aw-compare__line" aria-hidden="true"><span></span></span>
+      <input class="aw-compare__range" type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+    </div>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:pricing -->
+<section class="aw-section aw-pricing" id="pricing">
+  <div class="aw-wrap">
+    <div class="aw-head">
+      <h2 class="aw-h2">Membership for people without insurance</h2>
+      <p class="aw-lede">One yearly fee covers your routine care and takes money off everything else. Cancel any time.</p>
+    </div>
+    <div class="aw-plans">
+      <article class="aw-plan">
+        <h3>Essential</h3>
+        <p class="aw-plan__price"><strong>$49</strong> per year</p>
+        <p class="aw-plan__for">For adults who just need routine care.</p>
+        <ul class="aw-ticks"><li>1 exam and clean a year</li><li>Digital X-rays when needed</li><li>10% off all treatment</li></ul>
+        <a class="aw-btn aw-btn--ghost" href="#book">Choose Essential</a>
+      </article>
+      <article class="aw-plan aw-plan--featured">
+        <p class="aw-plan__badge">Most chosen</p>
+        <h3>Complete</h3>
+        <p class="aw-plan__price"><strong>$120</strong> per year</p>
+        <p class="aw-plan__for">Twice-yearly care plus whitening savings.</p>
+        <ul class="aw-ticks"><li>2 exams and cleans a year</li><li>Unlimited emergency consults</li><li>15% off all treatment</li><li>Oral care kit every 6 months</li></ul>
+        <a class="aw-btn aw-btn--pink" href="#book">Choose Complete</a>
+      </article>
+      <article class="aw-plan">
+        <h3>Family</h3>
+        <p class="aw-plan__price"><strong>$160</strong> per year</p>
+        <p class="aw-plan__for">Covers 2 adults and up to 3 children.</p>
+        <ul class="aw-ticks"><li>2 exams and cleans each</li><li>Fissure sealants for kids</li><li>15% off all treatment</li></ul>
+        <a class="aw-btn aw-btn--ghost" href="#book">Choose Family</a>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:team -->
+<section class="aw-section aw-team" id="team">
+  <div class="aw-wrap">
+    <div class="aw-head">
+      <h2 class="aw-h2">The dentists you will meet</h2>
+      <p class="aw-lede">Small team, same faces every visit.</p>
+    </div>
+    <div class="aw-team__grid">
+      <article class="aw-doc">
+        <figure class="aw-arch"><img src="assets/images/team-1.jpg" alt="Portrait of Dr. Maya Santos" loading="lazy"></figure>
+        <h3>Dr. Maya Santos</h3>
+        <p>Founder and general dentist. Looks after nervous patients and family care.</p>
+      </article>
+      <article class="aw-doc">
+        <figure class="aw-arch"><img src="assets/images/team-2.jpg" alt="Portrait of Dr. Daniel Reyes" loading="lazy"></figure>
+        <h3>Dr. Daniel Reyes</h3>
+        <p>Oral surgeon. Leads implants and wisdom tooth removal.</p>
+      </article>
+      <article class="aw-doc">
+        <figure class="aw-arch"><img src="assets/images/team-3.jpg" alt="Portrait of Dr. Hana Lim" loading="lazy"></figure>
+        <h3>Dr. Hana Lim</h3>
+        <p>Orthodontist. Braces and clear aligners for teens and adults.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:reviews -->
+<section class="aw-section aw-reviews">
+  <div class="aw-wrap">
+    <h2 class="aw-h2">What patients tell us</h2>
+    <div class="aw-reviews__grid">
+      <figure class="aw-quote aw-quote--big">
+        <blockquote>I hadn't been to a dentist in eight years because of nerves. Dr. Santos explained every step and let me take breaks. I actually look forward to my check-ups now.</blockquote>
+        <figcaption><span class="aw-quote__av">JC</span><span><strong>Jasmine C.</strong>Patient since 2021</span></figcaption>
+      </figure>
+      <figure class="aw-quote">
+        <blockquote>The quote they gave me for my implant was exactly what I paid. No surprises at all.</blockquote>
+        <figcaption><span class="aw-quote__av">MP</span><span><strong>Mark P.</strong>Implant patient</span></figcaption>
+      </figure>
+      <figure class="aw-quote">
+        <blockquote>Booked online at 9 pm, seen the next morning for a cracked tooth. Brilliant.</blockquote>
+        <figcaption><span class="aw-quote__av">AL</span><span><strong>Aisha L.</strong>Emergency visit</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:faq -->
+<section class="aw-section aw-faq" id="faq">
+  <div class="aw-wrap aw-faq__grid">
+    <div>
+      <h2 class="aw-h2">Questions people ask before booking</h2>
+      <p class="aw-lede">Can't find your answer? Message us and a real person will reply within one working hour.</p>
+    </div>
+    <div class="aw-faq__list">
+      <details open><summary>Do you accept my insurance?</summary><p>We work with over 100 insurance plans and submit claims for you. Send us your provider name when booking and we will confirm your cover before your visit.</p></details>
+      <details><summary>I'm very nervous about the dentist. Can you help?</summary><p>Yes. Tell us when you book and we will give you a longer appointment, explain everything before we start, and agree a stop signal. Sedation is available for longer treatments.</p></details>
+      <details><summary>What if I have a dental emergency?</summary><p>We hold emergency slots every weekday morning. Call as soon as we open and we will see you the same day whenever possible.</p></details>
+      <details><summary>Can I pay in instalments?</summary><p>Treatments over $500 can be split into monthly payments with no interest for up to 12 months.</p></details>
+      <details><summary>How long does a first visit take?</summary><p>Around 45 minutes, including the exam, any X-rays and time to talk through your options.</p></details>
+    </div>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:book -->
+<section class="aw-section aw-book" id="book">
+  <div class="aw-wrap aw-book__grid">
+    <div class="aw-book__info">
+      <h2 class="aw-h2">Book your visit</h2>
+      <p class="aw-lede">Send us your preferred time and we will confirm by text within one working hour.</p>
+      <table class="aw-hours">
+        <caption class="aw-sr">Opening hours</caption>
+        <tr><th scope="row">Monday to Friday</th><td>8:00 am to 7:00 pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>9:00 am to 5:00 pm</td></tr>
+        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </table>
+      <p class="aw-book__contact"><a href="tel:+15550142290">+1 555 014 2290</a><br><a href="mailto:hello@archwaydental.com">hello@archwaydental.com</a><br>24 Linden Avenue, Suite 3, Brookfield</p>
+    </div>
+    <form class="aw-form" data-aw-form novalidate>
+      <div class="aw-form__row">
+        <label>Full name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <div class="aw-form__row">
+        <label>Treatment
+          <select name="treatment" required>
+            <option value="">Choose one</option>
+            <option>Check-up &amp; cleaning</option>
+            <option>Teeth whitening</option>
+            <option>Braces &amp; clear aligners</option>
+            <option>Dental implants</option>
+            <option>Fillings &amp; crowns</option>
+            <option>Wisdom teeth</option>
+            <option>Emergency / tooth pain</option>
+          </select>
+        </label>
+        <label>Preferred date<input name="date" type="date" required></label>
+      </div>
+      <fieldset class="aw-form__times">
+        <legend>Best time of day</legend>
+        <label><input type="radio" name="time" value="Morning" checked><span>Morning</span></label>
+        <label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+        <label><input type="radio" name="time" value="Evening"><span>Evening</span></label>
+      </fieldset>
+      <label><span>Anything we should know? <span class="aw-form__opt">(optional)</span></span><textarea name="notes" rows="3"></textarea></label>
+      <p class="aw-form__error" role="alert" hidden>Please fill in your name, phone, email, treatment and date.</p>
+      <button class="aw-btn aw-btn--dark aw-btn--lg" type="submit">Request appointment</button>
+      <div class="aw-form__done" role="status" hidden>
+        <strong>Appointment requested</strong>
+        <p>Thanks. We will text you within one working hour to confirm your time.</p>
+      </div>
+    </form>
+  </div>
+</section>
+<!-- /section -->
+
+<!-- section:journal -->
+<section class="aw-section aw-journal">
+  <div class="aw-wrap">
+    <div class="aw-head aw-head--row">
+      <h2 class="aw-h2">From the journal</h2>
+      <a class="aw-link" href="#">Read all articles</a>
+    </div>
+    <div class="aw-journal__grid">
+      <article class="aw-post">
+        <figure><img src="assets/images/blog-1.jpg" alt="Dentist using an intraoral 3D scanner" loading="lazy"></figure>
+        <p class="aw-post__meta">Technology, 6 min read</p>
+        <h3><a href="#">How 3D scans replaced those gooey impression trays</a></h3>
+      </article>
+      <article class="aw-post">
+        <figure><img src="assets/images/blog-2.jpg" alt="Toothbrush and floss on a bathroom shelf" loading="lazy"></figure>
+        <p class="aw-post__meta">Everyday care, 4 min read</p>
+        <h3><a href="#">Why a 6-month check-up catches what brushing misses</a></h3>
+      </article>
+      <article class="aw-post">
+        <figure><img src="assets/images/blog-3.jpg" alt="Child laughing during a dental visit" loading="lazy"></figure>
+        <p class="aw-post__meta">Kids, 5 min read</p>
+        <h3><a href="#">Getting your child comfortable with their first visit</a></h3>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- /section -->
+</main>
+
+<!-- section:footer -->
+<footer class="aw-footer">
+  <div class="aw-wrap">
+    <div class="aw-footer__cta">
+      <p>Ready when you are.</p>
+      <a class="aw-btn aw-btn--pink aw-btn--lg" href="#book">Book a visit</a>
+    </div>
+    <div class="aw-footer__grid">
+      <div>
+        <a class="aw-logo aw-logo--light" href="#top">
+          <svg class="aw-logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34V20a12 12 0 0 1 24 0v14" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><circle cx="20" cy="21" r="3.2" fill="#F0A99E"/></svg>
+          <span>Archway<small>Dental Studio</small></span>
+        </a>
+        <p class="aw-footer__about">Gentle, modern dentistry for the whole family since 2014.</p>
+      </div>
+      <nav aria-label="Treatments">
+        <h3>Treatments</h3>
+        <ul><li><a href="#treatments">Check-ups &amp; cleaning</a></li><li><a href="#treatments">Teeth whitening</a></li><li><a href="#treatments">Braces &amp; aligners</a></li><li><a href="#treatments">Dental implants</a></li><li><a href="#treatments">Wisdom teeth</a></li></ul>
+      </nav>
+      <div>
+        <h3>Visit</h3>
+        <p>24 Linden Avenue, Suite 3<br>Brookfield</p>
+        <p>Mon to Fri 8 am to 7 pm<br>Sat 9 am to 5 pm</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="tel:+15550142290">+1 555 014 2290</a><br><a href="mailto:hello@archwaydental.com">hello@archwaydental.com</a></p>
+      </div>
+    </div>
+    <p class="aw-footer__legal">&copy; <span data-aw-year>2026</span> Archway Dental Studio. Demo site.</p>
+  </div>
+</footer>
+<!-- /section -->
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
