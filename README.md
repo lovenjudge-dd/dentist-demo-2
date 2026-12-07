@@ -22,7 +22,7 @@ A custom dental clinic website, inspired by the structure of the "Prodent" Eleme
 
 ## Design
 
-- Colours: spruce `#12332E`, mint `#DCEAE3`, enamel `#F8FAF7`, gum pink `#F0A99E`, ink `#14211E`
+- Colours: navy `#0F2F57`, sky `#DAE7F6`, enamel `#F8FAFD`, blush pink accent `#F0A99E`, ink `#111C2B`
 - Fonts: Bricolage Grotesque (headings), Instrument Sans (body), from Google Fonts
 - Motif: arch shapes (the dental arch) for photos and step markers
 - All classes are prefixed `aw-` so nothing clashes with a WordPress theme
